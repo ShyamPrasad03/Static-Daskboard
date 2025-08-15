@@ -1,0 +1,26 @@
+ *{
+    box-sizing: border-box;
+ }
+ body{
+    margin: 0%;
+ }
+ .col-md-2 {
+    width: 100%;
+    height: 100vh;
+ }
+ .profile .prof-img{
+    width: 100%;
+ }
+ .profile .prof-img img{
+    width:20%;
+ }
+ .flex{
+    display: flex;
+    flex-wrap: wrap;
+ }
+.card-img i{
+   padding-top: 60px;
+   width: 200px;
+   height: max-content;
+}
+
